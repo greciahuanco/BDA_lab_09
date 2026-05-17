@@ -1,0 +1,18 @@
+<div class="container mt-4">
+  <h2>Nuevo Usuario</h2>
+  <form (ngSubmit)="guardar()">
+    <div class="mb-3">
+      <label>Nombre</label>
+      <input class="form-control" [(ngModel)]="usuario.nombre" name="nombre" required>
+    </div>
+    <div class="mb-3">
+      <label>Email</label>
+      <input class="form-control" [(ngModel)]="usuario.email" name="email" required>
+    </div>
+    <div class="mb-3">
+      <label>Edad</label>
+      <input type="number" class="form-control" [(ngModel)]="usuario.edad" name="edad">
+    </div>
+    <button class="btn btn-success">Guardar</button>
+  </form>
+</div>
